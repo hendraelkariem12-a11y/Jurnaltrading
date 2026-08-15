@@ -6,7 +6,7 @@ import streamlit as st
 # ==========================================
 # ⚙️ KONFIGURASI BOT TELEGRAM
 # ==========================================
-TOKEN_BOT = "8650235080:AAH05_asfJ1uFvXTI3-koCvxGfRyZY1Q1e4"
+TOKEN_BOT = "8954780200:AAEojJdL86_v_8ohBMdxCAjwAQJcq9_SNec"
 CHAT_ID = "7597996831"
 
 
